@@ -1,6 +1,6 @@
 #AI supporting BI 
 
-Deep learning is part of machine learning which is part of Artificial intelligence. There is a convergence happening where AI in future will assist with BI use cases. Below are some Machine learning example use cases  
+Deep learning is part of machine learning which is part of Artificial intelligence. There is a convergence happening where Data science is merging with BI and exponentially increasing the value for business partners. The AI is aiding in making faster decisions in self service and leveraging augmented AI. Below are some Machine learning example use cases  
 
 * Anomaly detection
 1. Fraud prevention 
